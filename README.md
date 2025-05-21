@@ -33,7 +33,7 @@ chmod +x prerequisites.sh && sudo ./prerequisites.sh
 sudo umount /path/to/chroot/dev
 ```
 
-** Creating the ISO **
+## Creating the ISO
 
 Set up the chroot environment: Install your desired packages within the chroot.
 Compress the filesystem: Use squashfs-tools to create a compressed filesystem image.
@@ -41,7 +41,7 @@ Configure the disk image: Set up the bootloader (isolinux), kernel, and include 
 Generate the ISO: Use genisoimage to create the final bootable ISO.
 Test the ISO: Burn the ISO to a CD or test it in a virtual machine.
 
-** Resources: **
+## Resources:
 
 How to Create a Custom Debian-Based ISO - Guide using xorriso, unsquashfs, and fakeroot for ISO configuration.
 Ubuntu LiveCD Customization - Persistent data setup.
