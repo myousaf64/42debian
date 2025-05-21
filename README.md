@@ -1,29 +1,60 @@
 # 42debian
 
-> [!NOTE]
-> The basic steps are to:
-> Create a chroot and install your packages there.
-> Compress the chroot system into a file.
-> Create and configure the disk image which will have the bootloader (isolinux), the kernel, the compressed file-system image and some other stuff.
-> Burn the Cd and test it out.
+A project to create a custom Debian-based ISO from scratch, including a chroot environment, compressed filesystem, and bootable disk image.
+
+## Overview
+
+This guide outlines the process to build a custom Debian-based live CD. The key steps are:
+
+1. Create a chroot environment and install required packages.
+2. Compress the chroot filesystem into a single file.
+3. Configure a disk image with the bootloader (isolinux), kernel, and compressed filesystem.
+4. Generate and test the bootable ISO.
 
 > [!WARNING]
-> bind your /dev to the chroot as well (not just devpts). Otherwise, grube-probe will error out and you won't be able to finish the installations. Replace /path/to/chroot/dev with your respective chroot.
+> Ensure you bind `/dev` to the chroot (not just `devpts`). Otherwise, `grub-probe` will fail, preventing installation completion. Replace `/path/to/chroot/dev` with your actual chroot path.
 
-to start the process
-```bash
-chmod +x prerequisites.sh && sudo ./prerequisites.sh
-```
-after the the script is done running and If you also bounded your /dev to the chroot, you should unbind that.
-```bash
-sudo umount /path/to/chroot/dev
-```
+## Prerequisites
 
-Creating the Cd Image Directory and Populating it
+Install the necessary tools to start the process:
+
 ```bash
 sudo apt-get install syslinux squashfs-tools genisoimage
 ```
 
+Then, run the prerequisite setup script:
+```bash
+chmod +x prerequisites.sh && sudo ./prerequisites.sh
+```
+
+> [!NOTE]
+> After the script completes, unbind the /dev mount from the chroot to avoid issues:
+```bash
+sudo umount /path/to/chroot/dev
+```
+
+** Creating the ISO **
+
+Set up the chroot environment: Install your desired packages within the chroot.
+Compress the filesystem: Use squashfs-tools to create a compressed filesystem image.
+Configure the disk image: Set up the bootloader (isolinux), kernel, and include the compressed filesystem.
+Generate the ISO: Use genisoimage to create the final bootable ISO.
+Test the ISO: Burn the ISO to a CD or test it in a virtual machine.
+
+** Resources: **
+
+How to Create a Custom Debian-Based ISO - Guide using xorriso, unsquashfs, and fakeroot for ISO configuration.
+Ubuntu LiveCD Customization - Persistent data setup.
+AskUbuntu: Create a LiveCD Distribution ISO - Community-driven guide.
+GitHub: mvallim/live-custom-ubuntu-from-scratch - Example project for Ubuntu-based live CD.
+GitHub: mvallim - Contributor profile.
+GitHub: kgilmer - Additional contributor profile.
+How to Create a Custom Ubuntu Live from Scratch - Detailed Ubuntu-based guide.
+Debian Installer Build - Official Debian documentation.
+Linux From Scratch - Comprehensive resource for building custom Linux systems.
+Reddit: How to Make Your Own Linux Distro - Community discussion.
+Reddit: doc_willis - Contributor profile.
+Google Search: Make a Custom Linux Distro - Additional references.
 Resources:
 - [ https://dev.to/vaiolabs_io/how-to-create-custom-debian-based-iso-4g37 ](Using xorriso, unsquashfs, and fakerooting to directly configure ISO)
 
