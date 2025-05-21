@@ -17,7 +17,7 @@
 > [!CAUTION]
 > Negative potential consequences of an action. -->
 
-[!NOTE]  
+> [!NOTE]
 > The basic steps are to:
 
 > Create a chroot and install your packages there.
