@@ -19,7 +19,6 @@
 
 > [!NOTE]
 > The basic steps are to:
-
 > Create a chroot and install your packages there.
 > Compress the chroot system into a file.
 > Create and configure the disk image which will have the bootloader (isolinux), the kernel, the compressed file-system image and some other stuff.
