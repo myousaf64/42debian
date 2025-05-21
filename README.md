@@ -1,22 +1,5 @@
 # 42debian
 
-<!-- Markdown Alert extensions for emphasizign critical information -->
-
-<!-- [!NOTE]
-> Highlights information that users should take into account, even when skimming.
-
-> [!TIP]
-> Optional information to help a user be more successful.
-
-> [!IMPORTANT]
-> Crucial information necessary for users to succeed.
-
-> [!WARNING]
-> Critical content demanding immediate user attention due to potential risks.
-
-> [!CAUTION]
-> Negative potential consequences of an action. -->
-
 > [!NOTE]
 > The basic steps are to:
 > Create a chroot and install your packages there.
@@ -55,8 +38,3 @@ https://www.reddit.com/user/doc_willis/
 https://www.linuxfromscratch.org/
 https://www.reddit.com/r/linuxquestions/comments/11ww1rz/how_to_make_my_own_linux_distro/
 https://www.google.com/search?q=make+a+custom+linux+distro&oq=make+a+custom+linux+distro&gs_lcrp=EgZjaHJvbWUyBggAEEUYOdIBCDYwNzZqMGo0qAIAsAIA&sourceid=chrome&ie=UTF-8
-https://github.com/42paris/minilibx-linux
-https://github.com/42paris/minilibx-linux/tree/7dc53a411a7d4ae286c60c6229bd1e395b0efb82
-https://github.com/SeanAndrie/FdF/tree/ae9e4c77a8b577e33f779be4932ff634d6914b66
-https://github.com/SeanAndrie/42-Cursus
-
