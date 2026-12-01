@@ -1,4 +1,10 @@
-# 42debian
+# Custom OS image builds
+
+Scripts that build a custom bootable Debian ISO from scratch.
+
+## Technical details
+
+42 Abu Dhabi project: **42debian**.
 
 A project to create a custom Debian-based ISO from scratch, including a chroot environment, compressed filesystem, and bootable disk image.
 
